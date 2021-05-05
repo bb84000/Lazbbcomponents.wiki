@@ -52,10 +52,40 @@ Extra components with properties unavailable in Lazarus/FPC native components
   **Alignment** : Title position on the box : Left, right or center<br>
   **BorderColor** (Tcolor) : Color of the box border
 
-<h2 id="astro">
-LazbbAstroComponents packet
-</h2>
 
+<h2 id="astro"> LazbbAstroComponents packet </h2>
+
+**TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
+**TMoonphases** : Provides moon phases array for a selected year
+
+### TSuntime properties
+
+   **Sundate** (TDateTime) : Selected day<br>
+   **TimeZone** (Double) : Time offset in hours<br>
+   DST (Double) : Daylight saving time (0: no, 1: yes);
+   Latitude (Double) : Latitude in decimal degrees (N : positive, S : negative)
+   Longitude (Double) : Longitude in decimal degrees (E : positive, W : negative)
+   Altitude (Integer) : Not yet implemented
+   TypeSun (TSunrise) : Sunrise/sunset type: standard, civil, nautic ou astro
+   Sunrise (TDateTime) : Sunrise at the selected date (Sundate)
+   Sunset (TDateTime) : Sunset
+   SunNoon (TDateTime) : Noon
+
+
+TMoonphases
+   Moonyear (Integer) : Selected year for moon phases
+   Moondate (TDateTime) : Selected date for the function isMoon
+   isMoon (TMoonRecord) : Is there a moon phase on the day Moondate
+   TMoonRecord
+      MDays (TDateTime) : Moonphase date and hour, or InvalidDate (01/01/0001) if not found
+      MType (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
+                      Full moon, Waning gibbous, third/last quarter, Waning crescent
+      MIndex (Integer) : 0 (NM) to 7 (WC) Useful to acces MoonImages and/or customize application
+
+   Crescent (Boolean) : True, the list has 8 phases and has 112 dates and hours
+                        False, the list has 4 phases and has 56 date and hours
+   Moondays (TMoonDays) : Array of 56 TMoonRecords containing moon pahses for the year Moonyear
+   MoonImages (TImageList): List of 8 moon images in the order shown on MType value                       
  
 Free use.
 
