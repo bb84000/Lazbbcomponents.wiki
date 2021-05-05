@@ -62,31 +62,29 @@ Extra components with properties unavailable in Lazarus/FPC native components
 
    **Sundate** (TDateTime) : Selected day<br>
    **TimeZone** (Double) : Time offset in hours<br>
-   DST (Double) : Daylight saving time (0: no, 1: yes);
-   Latitude (Double) : Latitude in decimal degrees (N : positive, S : negative)
-   Longitude (Double) : Longitude in decimal degrees (E : positive, W : negative)
-   Altitude (Integer) : Not yet implemented
-   TypeSun (TSunrise) : Sunrise/sunset type: standard, civil, nautic ou astro
-   Sunrise (TDateTime) : Sunrise at the selected date (Sundate)
-   Sunset (TDateTime) : Sunset
-   SunNoon (TDateTime) : Noon
+   **DST** (Double) : Daylight saving time (0: no, 1: yes)<br>
+   **Latitude** (Double) : Latitude in decimal degrees (N : positive, S : negative)<br>
+   **Longitude** (Double) : Longitude in decimal degrees (E : positive, W : negative)<br>
+   **Altitude** (Integer) : Not yet implemented<br>
+   **TypeSun** (TSunrise) : Sunrise/sunset type: standard, civil, nautic or astro<br>
+   **Sunrise** (TDateTime) : Sunrise at the selected date (Sundate)<br>
+   **Sunset** (TDateTime) : Sunset<br>
+   **SunNoon** (TDateTime) : Noon
 
+### TMoonphases properties
 
-TMoonphases
-   Moonyear (Integer) : Selected year for moon phases
-   Moondate (TDateTime) : Selected date for the function isMoon
-   isMoon (TMoonRecord) : Is there a moon phase on the day Moondate
-   TMoonRecord
-      MDays (TDateTime) : Moonphase date and hour, or InvalidDate (01/01/0001) if not found
-      MType (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
-                      Full moon, Waning gibbous, third/last quarter, Waning crescent
-      MIndex (Integer) : 0 (NM) to 7 (WC) Useful to acces MoonImages and/or customize application
-
-   Crescent (Boolean) : True, the list has 8 phases and has 112 dates and hours
-                        False, the list has 4 phases and has 56 date and hours
-   Moondays (TMoonDays) : Array of 56 TMoonRecords containing moon pahses for the year Moonyear
-   MoonImages (TImageList): List of 8 moon images in the order shown on MType value                       
- 
+   **Moonyear** (Integer) : Selected year for moon phases<br>
+   **Moondate** (TDateTime) : Selected date for the function isMoon<br>
+   **Moondays** (TMoonDays) : Array of 56 TMoonRecords containing moon pahses for the year Moonyear<br>
+   **MoonImages** (TImageList): List of 8 moon images in the order shown on MType value<br>
+   **Crescent** (Boolean) : _True_, the list has 8 phases and has 112 dates and hours ; _False_, the list has 4 phases and has 56 date and hours<br>
+   **isMoon function** (TMoonRecord) : Returns a Tmoonrecord if there a moon phase on the day Moondate, else retunr an invalid datre in the MDays field<br>
+   **TMoonRecord**<br>
+      _MDays_ (TDateTime) : Moonphase date and hour, or InvalidDate (01/01/0001) if not found<br>
+      _MType_ (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
+                      Full moon, Waning gibbous, third/last quarter, Waning crescent<br>
+      _MIndex_ (Integer) : 0 (NM) to 7 (WC) Useful to acces MoonImages and/or customize application<br>
+                 
 Free use.
 
 bb - sdtp - april 2021   
