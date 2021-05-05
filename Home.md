@@ -77,8 +77,8 @@ Extra components with properties unavailable in Lazarus/FPC native components
    **Moondate** (TDateTime) : Selected date for the function isMoon<br>
    **Moondays** (TMoonDays) : Array of 56 or 112 TMoonRecords containing moon phases for the year Moonyear<br>
    **MoonImages** (TImageList): List of 8 moon images in the order shown on MType value<br>
-   **Crescent** (Boolean) : _True_, the list has 8 phases and has 112 dates and hours ; _False_, the list has 4 phases and has 56 date and hours<br>
-   **isMoon function** (TMoonRecord) : Returns a Tmoonrecord if there a moon phase on the day Moondate, else retunr an invalid datre in the MDays field<br>
+   **Crescent** (Boolean) : _True_, the list has 8 phases and has 112 dates and hours ; _False_, the list has 4 phases and has 56 dates and hours<br>
+   **isMoon function** (TMoonRecord) : Returns a Tmoonrecord if there a moon phase on the day Moondate, else retunr an invalid date in the MDays field<br>
    **TMoonRecord**<br>
       _MDays_ (TDateTime) : Moonphase date and hour, or InvalidDate (01/01/0001) if not found<br>
       _MType_ (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
