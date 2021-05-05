@@ -1,4 +1,4 @@
-# Lazarus Components 
+# Composants Lazarus 
 
 [Goto English home page](https://github.com/bb84000/Lazbbcomponents/wiki/)<br>
 [Aller à LazbbAstroComponents](#astro)
@@ -32,14 +32,15 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   **ScrollDirection** : sens de défilement, gauche à droite ou droite à gauche. Par 
             défaut, défilement de gauche à droite. 
 
-### TcolorPicker properties
+### Propriétés de TcolorPicker
 
-  Base colors, and their identifiers cannot be changed.<br>
-  Selected text cannot be edited. To change the selected color, use the colors dialog
-  or paste a color with the popup menu. An invalid color is ignored.<br>
-  Selected colours not in base colours are added at the end of the list.
-  Like base combo box, component height is related to the items height.<br>
-  The colors dialog is localized by the operating system.
+  Les couleurs de base, ainsi que leurs identifiants ne peuvent pas être changés.<br>
+    Le texte sélectionné n'est pas éditable. Pour changer la coueur  sélectionnée, utiliser
+  le dialogue de couleurs ou coller une couleur avec le menu popup. Une couleur invalide
+  n'est pas prise en compte.<br>
+  Les couleurs qui ne sont pas de base s'ajoutent à la fin de la liste.<br>  
+  Comme avec la combo box de base, la hauteur du composant dépend de la hauteur des items.<br>
+  Le dialogue de couleurs est localisé par le système d'exploitation.
 
   **Color** (TColor): Initial color<br>
   **MnuCopyCaption**, **MnuPasteCaption** (String): allow popup localization
