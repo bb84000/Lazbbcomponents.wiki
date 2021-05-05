@@ -87,4 +87,4 @@ Extra components with properties unavailable in Lazarus/FPC native components
                  
 Free use.
 
-bb - sdtp - april 2021   
+bb - sdtp - may 2021   
