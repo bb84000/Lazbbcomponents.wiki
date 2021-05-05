@@ -83,11 +83,11 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
    **Crescent** (Boolean) : _True_, la liste a 8 phases et 112 dates et heures ; _False_, la liste a 4 phases et 56 dates et heures<br>
    **isMoon function** (TMoonRecord) : Retourne un Tmoonrecord s'il y a une phase au jour Moondate, sinon retourne une date invalide dans le champ MDays<br>
    **TMoonRecord**<br>
-      _MDays_ (TDateTime) : Moonphase date and hour, or InvalidDate (01/01/0001) if not found<br>
-      _MType_ (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
+      _MDays_ (TDateTime) : date et heure de la phase de la lune Moonphase, o une date invalide (01/01/0001) si non trouvé<br>
+      _MType_ (String) : En anglais : New Moon, Waxing crescent, First quarter, Waxing gibbous,
                       Full moon, Waning gibbous, third/last quarter, Waning crescent<br>
-      _MIndex_ (Integer) : 0 (NM) to 7 (WC) Useful to acces MoonImages and/or customize application<br>
+      _MIndex_ (Integer) : 0 (NM) à 7 (WC) Sert à accéder à MoonImages et/ou personnaliser l'application<br>
                  
-Free use.
+Utilisation libre.
 
 bb - sdtp - mai 2021   
