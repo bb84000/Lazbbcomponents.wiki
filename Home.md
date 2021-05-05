@@ -10,7 +10,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 **TSCrollButton** : Text scrolling button (TSpeedbutton descendant)<br>
 **TSCrollLabel** : Text scrolling label (TLabel descendant)<br>
 **TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
-
+**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.
 **TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment
 
 ### TSCrollButton and TScrollLabel properties
