@@ -10,6 +10,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 **TSCrollButton** : Text scrolling button (TSpeedbutton descendant)<br>
 **TSCrollLabel** : Text scrolling label (TLabel descendant)<br>
 **TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
+
 **TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment
 
 ### TSCrollButton and TScrollLabel properties
@@ -34,7 +35,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
   Base colors, and their identifiers cannot be changed.<br>
   Selected text cannot be edited. To change the selected color, use the colors dialog
   or paste a color with the popup menu. An invalid color is ignored.<br>
-  Selected colours not in base colours are added at the end of the list.
+  Selected colours not in base colours are added at the end of the list.<br>
   Like base combo box, component height is related to the items height.<br>
   The colors dialog is localized by the operating system.
 
