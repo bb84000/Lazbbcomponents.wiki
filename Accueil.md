@@ -42,46 +42,46 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   Comme avec la combo box de base, la hauteur du composant dépend de la hauteur des items.<br>
   Le dialogue de couleurs est localisé par le système d'exploitation.
 
-  **Color** (TColor): Initial color<br>
-  **MnuCopyCaption**, **MnuPasteCaption** (String): allow popup localization
+  **Color** (TColor): Couleur initiale<br>
+  **MnuCopyCaption**, **MnuPasteCaption** (String): permet une localisation du menu popup
 
-### TCheckBoxX properties
+### Propriétés de TCheckBoxX
 
-  **CheckBoxType** : colour, square, cross, check, image.<br>
-  **CheckboxColor** (Tcolor) : check square color
+  **CheckBoxType** : carré, croix, coche, image.<br>
+  **CheckboxColor** (Tcolor) : couleur du carré
  
-### TitlePanel properties
+### Propriétés de TitlePanel
 
-  **Alignment** : Title position on the box : Left, right or center<br>
-  **BorderColor** (Tcolor) : Color of the box border
+  **Alignment** : Position du titre sur la boîte : gauche, droite ou centre<br>
+  **BorderColor** (Tcolor) : Couleur de la bordure
 
 
-<h2 id="astro"> LazbbAstroComponents packet </h2>
+<h2 id="astro">Paquet LazbbAstroComponents</h2>
 
-**TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
-**TMoonphases** : Provides moon phases array for a selected year
+**TSuntime** : Fournit les heures de lever, de zénith et de coucher du soleil pour une date donnée.<br>
+**TMoonphases** : Fournit les phases de la lune, avec les heures d'apparition, pour une année donnée 
 
-### TSuntime properties
+### Propriétés de TSuntime
 
-   **Sundate** (TDateTime) : Selected day<br>
-   **TimeZone** (Double) : Time offset in hours<br>
-   **DST** (Double) : Daylight saving time (0: no, 1: yes)<br>
-   **Latitude** (Double) : Latitude in decimal degrees (N : positive, S : negative)<br>
-   **Longitude** (Double) : Longitude in decimal degrees (E : positive, W : negative)<br>
-   **Altitude** (Integer) : Not yet implemented<br>
-   **TypeSun** (TSunrise) : Sunrise/sunset type: standard, civil, nautic or astro<br>
-   **Sunrise** (TDateTime) : Sunrise at the selected date (Sundate)<br>
-   **Sunset** (TDateTime) : Sunset<br>
-   **SunNoon** (TDateTime) : Noon
+   **Sundate** (TDateTime) : Jour sélectionné<br>
+   **TimeZone** (Double) : Décalage horaire en heures<br>
+   **DST** (Double) : Heure d'été (0: non, 1: oui)<br>
+   **Latitude** (Double) : Latitude en degrés décimaux (N : positive, S : négative)<br>
+   **Longitude** (Double) : Longitude en degrés décimaux (E : positive, O : négative)<br>
+   **Altitude** (Integer) : Pas encore implémenté<br>
+   **TypeSun** (TSunrise) : Type de lever/coucher: standard, civil, nautic ou astro<br>
+   **Sunrise** (TDateTime) : Lever du soleil à la date sélectionnée (Sundate)<br>
+   **Sunset** (TDateTime) : Coucher du soleil<br>
+   **SunNoon** (TDateTime) : Soleil au zénith
 
-### TMoonphases properties
+### Propriétés de TMoonphases
 
-   **Moonyear** (Integer) : Selected year for moon phases<br>
-   **Moondate** (TDateTime) : Selected date for the function isMoon<br>
-   **Moondays** (TMoonDays) : Array of 56 or 112 TMoonRecords containing moon phases for the year Moonyear<br>
-   **MoonImages** (TImageList): List of 8 moon images in the order shown on MType value<br>
-   **Crescent** (Boolean) : _True_, the list has 8 phases and has 112 dates and hours ; _False_, the list has 4 phases and has 56 date and hours<br>
-   **isMoon function** (TMoonRecord) : Returns a Tmoonrecord if there a moon phase on the day Moondate, else retunr an invalid datre in the MDays field<br>
+   **Moonyear** (Integer) : Année choisie pour les phases de la lune<br>
+   **Moondate** (TDateTime) : Date choisie pour la fonction isMoon<br>
+   **Moondays** (TMoonDays) : Array de 56 ou 112 TMoonRecords contenant les phases de la lune pour l'année Moonyear<br>
+   **MoonImages** (TImageList): Liste de 8 images de lune dans l'ordre indiqué à la valeur MType<br>
+   **Crescent** (Boolean) : _True_, la liste a 8 phases et 112 dates et heures ; _False_, la liste a 4 phases et 56 dates et heures<br>
+   **isMoon function** (TMoonRecord) : Retourne un Tmoonrecord s'il y a une phase au jour Moondate, sinon retourne une date invalide dans le champ MDays<br>
    **TMoonRecord**<br>
       _MDays_ (TDateTime) : Moonphase date and hour, or InvalidDate (01/01/0001) if not found<br>
       _MType_ (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
@@ -90,4 +90,4 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
                  
 Free use.
 
-bb - sdtp - april 2021   
+bb - sdtp - mai 2021   
