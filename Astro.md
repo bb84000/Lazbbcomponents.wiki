@@ -1,16 +1,18 @@
 # LazbbAstroComponents packet<br>
 
-[Vers page du paquet en Français](https://github.com/bb84000/Lazbbcomponents/wiki/Astre)<br>
+[Vers page du paquet en Français](https://github.com/bb84000/Lazbbcomponents/wiki//Astre)<br>
 
 **TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
 **TMoonphases** : Provides moon phases array for a selected year
+**TSeasons** : Provides seasons dates for acces selected year
+**TEaster** : Provides Easter, Ascension and Pentecost dates for a selected year
 
 ### TSuntime properties
 
    **Sundate** (TDateTime) : Selected day<br>
    **TimeZone** (Double) : Time offset in hours<br>
    **DST** (Double) : Daylight saving time (0: no, 1: yes)<br>
-   **Latitude** (Double) : Latitude in decimal degrees (N : positive, S : negative)<br>
+    **Latitude** (Double) : Latitude in decimal degrees (N : positive, S : negative)<br>
    **Longitude** (Double) : Longitude in decimal degrees (E : positive, W : negative)<br>
    **Altitude** (Integer) : Not yet implemented<br>
    **TypeSun** (TSunrise) : Sunrise/sunset type: standard, civil, nautic or astro<br>
@@ -31,6 +33,26 @@
       _MType_ (String) : New Moon, Waxing crescent, First quarter, Waxing gibbous,
                       Full moon, Waning gibbous, third/last quarter, Waning crescent<br>
       _MIndex_ (Integer) : 0 (NM) to 7 (WC) Useful to acces MoonImages and/or customize application<br>
+	  
+  
+### TSeasons properties
+
+   **Seasyear** (Integer) : Selected date for seasons<br>
+   **TimeZone** (Double) : Time offset in hours<br>
+   **SpringDate** (TDateTime) : Spring date<br>
+   **SummerDate** (TdateTime) : Summer date<br>
+   **AutumnDate** (TdateTime) : Autumn date<br>
+   **WinterDate** (TDateTime) : Winter date
+   
+### TEaster properties
+
+   **EasterYear** (Integer) : Selected date for Easter<br>
+   **InvalidYear** (Boolean) : Return value for invalid year<br>
+   **Easterdate** (TDateTime) : Easter date<br>
+   **EasterMondaydate** (TDateTime): Easter monday date<br>
+   **Ascensdate** (TDateTime) : Ascension datge<br>
+   **Pentecdate** (TDateTime) : Pentecost date<br>
+   **PentecMondaydate** (TDateTime) : Pentecost monday date
                  
 Free use.
 
