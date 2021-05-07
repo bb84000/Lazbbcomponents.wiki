@@ -16,7 +16,8 @@ Extra components with properties unavailable in Lazarus/FPC native components
 
 **TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
 **TMoonphases** : Provides moon phases array for a selected year
-
+**TSeasons** : Provides sesasons dates for a selected year<br>
+**TEaster** : Provides Easter, Eastermonday, Ascension, Pentecost and Pentecost monday dates
                  
 Free use.
 
