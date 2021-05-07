@@ -2,7 +2,7 @@
 
 [Goto English home page](https://github.com/bb84000/Lazbbcomponents/wiki/)<br>
 
-## [Paquet LazbbComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Controles) <br>
+## [Paquet LazbbComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Controls_fr) <br>
 
 Composants supplémentaires ayant des propriétés non disponibles dsans ceux de Lazarus/FPC  
 
