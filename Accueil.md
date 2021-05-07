@@ -1,23 +1,24 @@
-# Composants Lazarus 
+# Lazarus Components 
 
-[Goto English home page](https://github.com/bb84000/Lazbbcomponents/wiki/)<br>
+[Vers page d'accueil en Français](https://github.com/bb84000/Lazbbcomponents/wiki/Accueil)<br>
 
-## [Paquet LazbbComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Controles) <br>
+## [LazbbComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Controls) <br>
 
-Composants supplémentaires ayant des propriétés non disponibles dsans ceux de Lazarus/FPC  
+Extra components with properties unavailable in Lazarus/FPC native components
 
-**TSCrollButton** : Bouton à défilement de texte (Descendant de TSpeedbutton)<br>
-**TSCrollLabel** : Label à défilement de texte (Descendant de TLabel)<br>
-**TColorPicker** : Choix de couleurs similaire à celui de l'inspecteur de composants
-               (combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
-**TCheckBoxX** :  Case à cocher multifonctions : carré coloré, croix, coche, image.<br> 
-**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables  
+**TSCrollButton** : Text scrolling button (TSpeedbutton descendant)<br>
+**TSCrollLabel** : Text scrolling label (TLabel descendant)<br>
+**TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
+**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.
+**TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment
 
-## [Paquet LazbbAstroComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Astre) <br>
+## [LazbbAstroComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Astro)<br>
 
-**TSuntime** : Fournit les heures de lever, de zénith et de coucher du soleil pour une date donnée.<br>
-**TMoonphases** : Fournit les phases de la lune, avec les heures d'apparition, pour une année donnée 
-             
-Utilisation libre.
+**TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
+**TMoonphases** : Provides moon phases array for a selected year
+**TSeasons** : Provides sesasons dates for a selected year<br>
+**TEaster** : Provides Easter, Eastermonday, Ascension, Pentecost and Pentecost monday dates
+                 
+Free use.
 
-bb - sdtp - mai 2021     
+bb - sdtp - may 2021   
