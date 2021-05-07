@@ -1,6 +1,6 @@
 # LazbbAstroComponents packet<br>
 
-[Vers page du paquet en Français](https://github.com/bb84000/Lazbbcomponents/wiki//Astre)<br>
+[Vers page du paquet en Français](https://github.com/bb84000/Lazbbcomponents/wiki//Astro_fr)<br>
 
 **TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
 **TMoonphases** : Provides moon phases array for a selected year
