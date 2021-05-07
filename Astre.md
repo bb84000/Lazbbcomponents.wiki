@@ -46,12 +46,12 @@
    
 ### Propriétés de TEaster
 
-   **EasterYear** (Integer) : Année choisie pour Paques
-   **InvalidYear** (Boolean) : Valeur de retour si l'année est invalide
-   **Easterdate** (TDateTime) : Date de Paques
-   **EasterMondaydate** (TDateTime): Date du Lundi de Paques
-   **Ascensdate** (TDateTime) : Date de l'Ascension
-   **Pentecdate** (TDateTime) : Date de la Pentecôte
+   **EasterYear** (Integer) : Année choisie pour Paques<br>
+   **InvalidYear** (Boolean) : Valeur de retour si l'année est invalide<br>
+   **Easterdate** (TDateTime) : Date de Paques<br>
+   **EasterMondaydate** (TDateTime): Date du Lundi de Paques<br>
+   **Ascensdate** (TDateTime) : Date de l'Ascension<br>
+   **Pentecdate** (TDateTime) : Date de la Pentecôte<br>
    **PentecMondaydate** (TDateTime) : Date du lundi de pentecôte
                  
 Utilisation libre.
