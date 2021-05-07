@@ -15,7 +15,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 ## [LazbbAstroComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Astro)<br>
 
 **TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
-**TMoonphases** : Provides moon phases array for a selected year
+**TMoonphases** : Provides moon phases array for a selected year<br>
 **TSeasons** : Provides sesasons dates for a selected year<br>
 **TEaster** : Provides Easter, Eastermonday, Ascension, Pentecost and Pentecost monday dates
                  
