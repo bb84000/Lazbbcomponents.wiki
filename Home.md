@@ -2,7 +2,7 @@
 
 [Vers page d'accueil en Français](https://github.com/bb84000/Lazbbcomponents/wiki/Accueil)<br>
 
-## [LazbbComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Controls) <br>
+## [LazbbComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Controls_en) <br>
 
 Extra components with properties unavailable in Lazarus/FPC native components
 
