@@ -1,6 +1,6 @@
 # Paquet LazbbComponents<br>
 
-[Goto packet English page](https://github.com/bb84000/Lazbbcomponents/wiki/Astro)<br>
+[Goto packet English page](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_en)<br>
 
 **TSuntime** : Fournit les heures de lever, de zénith et de coucher du soleil pour une date donnée.<br>
 **TMoonphases** : Fournit les phases de la lune, avec les heures d'apparition, pour une année donnée 
