@@ -12,7 +12,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 **TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.
 **TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment
 
-## [LazbbAstroComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Astro)<br>
+## [LazbbAstroComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_en)<br>
 
 **TSuntime** : Provides sunrise, sunset and noon times for a selected date<br>
 **TMoonphases** : Provides moon phases array for a selected year<br>
