@@ -13,7 +13,7 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 **TCheckBoxX** :  Case à cocher multifonctions : carré coloré, croix, coche, image.<br> 
 **TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables  
 
-## [Paquet LazbbAstroComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Astre) <br>
+## [Paquet LazbbAstroComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_fr) <br>
 
 **TSuntime** : Fournit les heures de lever, de zénith et de coucher du soleil pour une date donnée.<br>
 **TMoonphases** : Fournit les phases de la lune, avec les heures d'apparition, pour une année donnée<br>
