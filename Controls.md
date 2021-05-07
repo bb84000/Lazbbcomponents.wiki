@@ -1,1 +1,54 @@
-Welcome
+# LazbbComponents packet<br>
+
+[Vers page du paquet en Français](https://github.com/bb84000/Lazbbcomponents/wiki/Accueil/Controls)<br>
+
+Extra components with properties unavailable in Lazarus/FPC native components
+
+**TSCrollButton** : Text scrolling button (TSpeedbutton descendant)<br>
+**TSCrollLabel** : Text scrolling label (TLabel descendant)<br>
+**TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
+**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.
+**TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment
+
+### TSCrollButton and TScrollLabel properties
+
+  **Scrolling** (True or false): Enable or disable caption scrolling. When caption is
+            shorter than button width, scrolling is always disabled. Default: 
+			scrolling  is not enabled.<br>
+  **ScrollInterval** (ms): Set the scroolling speed. A low interval means a high
+            scrolling speed. A too low value doesn(t allow a smooth scrolling as 
+			the processor cannot do its job in the interval. Default : 50 ms.<br>
+  **ScrollAutoString** (string): String added at teh end of the text during scrolling.
+            Default is '...'<br> 
+  **ScrollGraph** (True or false): Enable graphic (smooth) scrolling (pixel by pixel 
+            instead text scrolling (character by character). Default: graphic.<br>
+  **ScrollStep** (number): Scrolling step (character or pixel according scrolling 
+            mode). Default 1<br>
+  **ScrollDirection** : Scrolling direction, left to right or right to left.
+            Default : left to right.
+
+### TcolorPicker properties
+
+  Base colors, and their identifiers cannot be changed.<br>
+  Selected text cannot be edited. To change the selected color, use the colors dialog
+  or paste a color with the popup menu. An invalid color is ignored.<br>
+  Selected colours not in base colours are added at the end of the list.<br>
+  Like base combo box, component height is related to the items height.<br>
+  The colors dialog is localized by the operating system.
+
+  **Color** (TColor): Initial color<br>
+  **MnuCopyCaption**, **MnuPasteCaption** (String): allow popup localization
+
+### TCheckBoxX properties
+
+  **CheckBoxType** : colour, square, cross, check, image.<br>
+  **CheckboxColor** (Tcolor) : check square color
+ 
+### TitlePanel properties
+
+  **Alignment** : Title position on the box : Left, right or center<br>
+  **BorderColor** (Tcolor) : Color of the box border
+
+Free use.
+
+bb - sdtp - may 2021   
