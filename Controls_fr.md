@@ -1,6 +1,6 @@
 # Paquet LazbbComponents<br>
 
-[Goto packet English page](https://github.com/bb84000/Lazbbcomponents/wiki/Controls)<br>
+[Goto packet English page](https://github.com/bb84000/Lazbbcomponents/wiki/Controls_en)<br>
 
 Composants supplémentaires ayant des propriétés non disponibles dsans ceux de Lazarus/FPC  
 
