@@ -4,12 +4,32 @@
 
 Composants supplémentaires ayant des propriétés non disponibles dsans ceux de Lazarus/FPC  
 
+**TCheckBoxX** :  Case à cocher multifonctions : carré coloré, croix, coche, image.<br> 
+**TColorPicker** : Choix de couleurs similaire à celui de l'inspecteur de composants(combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
 **TSCrollButton** : Bouton à défilement de texte (Descendant de TSpeedbutton)<br>
 **TSCrollLabel** : Label à défilement de texte (Descendant de TLabel)<br>
-**TColorPicker** : Choix de couleurs similaire à celui de l'inspecteur de composants
-               (combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
-**TCheckBoxX** :  Case à cocher multifonctions : carré coloré, croix, coche, image.<br> 
-**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables  
+**TSignalMeter** : Une barre de progression plus rapide, permet la visualisation en temps réel du niveau d'un signal audio<br>
+**TLFPTimer** : Composant FPTimer<br> 			   
+**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables>br>  
+**TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables (expérimental)
+
+### Propriétés de TCheckBoxX
+
+  **CheckBoxType** : carré, croix, coche, image.<br>
+  **CheckboxColor** (Tcolor) : couleur du carré
+ 
+### Propriétés de TcolorPicker
+
+  Les couleurs de base, ainsi que leurs identifiants ne peuvent pas être changés.<br>
+    Le texte sélectionné n'est pas éditable. Pour changer la coueur  sélectionnée, utiliser
+  le dialogue de couleurs ou coller une couleur avec le menu popup. Une couleur invalide
+  n'est pas prise en compte.<br>
+  Les couleurs qui ne sont pas de base s'ajoutent à la fin de la liste.<br>  
+  Comme avec la combo box de base, la hauteur du composant dépend de la hauteur des items.<br>
+  Le dialogue de couleurs est localisé par le système d'exploitation.
+
+  **Color** (TColor): Couleur initiale<br>
+  **MnuCopyCaption**, **MnuPasteCaption** (String): permet une localisation du menu popup
 
 ### Propriétés de TSCrollButton et and TScrollLabel
 
@@ -29,24 +49,6 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   **ScrollDirection** : sens de défilement, gauche à droite ou droite à gauche. Par 
             défaut, défilement de gauche à droite. 
 
-### Propriétés de TcolorPicker
-
-  Les couleurs de base, ainsi que leurs identifiants ne peuvent pas être changés.<br>
-    Le texte sélectionné n'est pas éditable. Pour changer la coueur  sélectionnée, utiliser
-  le dialogue de couleurs ou coller une couleur avec le menu popup. Une couleur invalide
-  n'est pas prise en compte.<br>
-  Les couleurs qui ne sont pas de base s'ajoutent à la fin de la liste.<br>  
-  Comme avec la combo box de base, la hauteur du composant dépend de la hauteur des items.<br>
-  Le dialogue de couleurs est localisé par le système d'exploitation.
-
-  **Color** (TColor): Couleur initiale<br>
-  **MnuCopyCaption**, **MnuPasteCaption** (String): permet une localisation du menu popup
-
-### Propriétés de TCheckBoxX
-
-  **CheckBoxType** : carré, croix, coche, image.<br>
-  **CheckboxColor** (Tcolor) : couleur du carré
- 
 ### Propriétés de TitlePanel
 
   **Alignment** : Position du titre sur la boîte : gauche, droite ou centre<br>
@@ -54,4 +56,4 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   
 Utilisation libre
 
-bb- sdtp - Mai 2021
+bb- sdtp - Mars 2022
