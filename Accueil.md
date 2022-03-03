@@ -25,4 +25,4 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
              
 Utilisation libre.
 
-bb - sdtp - mars2022   
+bb - sdtp - mars 2022   
