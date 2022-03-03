@@ -4,7 +4,7 @@
 
 Extra components with properties unavailable in Lazarus/FPC native components
 
-**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.
+**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.<br>
 **TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
 **TSCrollButton** : Text scrolling button (TSpeedbutton descendant)<br>
 **TSCrollLabel** : Text scrolling label (TLabel descendant)<br>
