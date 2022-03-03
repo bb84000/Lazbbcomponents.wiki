@@ -11,8 +11,10 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
                (combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
 **TSCrollButton** : Bouton à défilement de texte (Descendant de TSpeedbutton)<br>
 **TSCrollLabel** : Label à défilement de texte (Descendant de TLabel)<br>
-               (combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
-**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables  
+**TSignalMeter** : Une barre de progression plus rapide, permet la visualisation en temps réel du niveau d'un signal audio<br>
+**TLFPTimer** : Composant FPTimer<br> 
+**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br> 
+**TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables (expérimental)
 
 ## [Paquet LazbbAstroComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_fr) <br>
 
@@ -23,4 +25,4 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
              
 Utilisation libre.
 
-bb - sdtp - mai 2021   
+bb - sdtp - mars2022   
