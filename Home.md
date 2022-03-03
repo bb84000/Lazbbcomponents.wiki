@@ -6,11 +6,14 @@
 
 Extra components with properties unavailable in Lazarus/FPC native components
 
+**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.<br>
+**TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
 **TSCrollButton** : Text scrolling button (TSpeedbutton descendant)<br>
 **TSCrollLabel** : Text scrolling label (TLabel descendant)<br>
-**TColorPicker** : Colors choice similar to Components inspector (Colors combo box plus colors dialog button)<br>
-**TCheckBoxX** : Multifunction check box: colored square, cross, check mark, image.
-**TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment
+**TSignalMeter** : A more responsive progress bar, allow real time audio signal strength<br>
+**TLFPTimer** : FPTimer component<br> 
+**TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment<br>
+**TbbTrackBar** : A customizable trackbar. Slider, ruler and scale colors can be changed (experimental)
 
 ## [LazbbAstroComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_en)<br>
 
