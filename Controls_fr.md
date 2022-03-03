@@ -9,8 +9,8 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 **TSCrollButton** : Bouton à défilement de texte (Descendant de TSpeedbutton)<br>
 **TSCrollLabel** : Label à défilement de texte (Descendant de TLabel)<br>
 **TSignalMeter** : Une barre de progression plus rapide, permet la visualisation en temps réel du niveau d'un signal audio<br>
-**TLFPTimer** : Composant FPTimer<br> 			   
-**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br>  
+**TLFPTimer** : Composant FPTimer<br>
+**TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br>
 **TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables (expérimental)
 
 ### Propriétés de TCheckBoxX
