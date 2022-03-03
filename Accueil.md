@@ -6,11 +6,12 @@
 
 Composants supplémentaires ayant des propriétés non disponibles dsans ceux de Lazarus/FPC  
 
-**TSCrollButton** : Bouton à défilement de texte (Descendant de TSpeedbutton)<br>
-**TSCrollLabel** : Label à défilement de texte (Descendant de TLabel)<br>
+**TCheckBoxX** :  Case à cocher multifonctions : carré coloré, croix, coche, image.<br> 
 **TColorPicker** : Choix de couleurs similaire à celui de l'inspecteur de composants
                (combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
-**TCheckBoxX** :  Case à cocher multifonctions : carré coloré, croix, coche, image.<br> 
+**TSCrollButton** : Bouton à défilement de texte (Descendant de TSpeedbutton)<br>
+**TSCrollLabel** : Label à défilement de texte (Descendant de TLabel)<br>
+               (combo box de couleurs plus bouton d'appel du dialogue de couleurs)<br>
 **TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables  
 
 ## [Paquet LazbbAstroComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_fr) <br>
