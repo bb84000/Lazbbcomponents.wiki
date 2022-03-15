@@ -11,7 +11,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 **TSignalMeter** : A more responsive progress bar, allow real time audio signal strength<br>
 **TLFPTimer** : FPTimer component<br> 
 **TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment<br>
-**TbbTrackBar** : A customizable trackbar. Slider, ruler and scale colors can be changed (experimental)
+**TbbTrackBar** : A customizable trackbar. Slider, ruler and scale colors can be changed 
 
 ### TCheckBoxX properties
 
