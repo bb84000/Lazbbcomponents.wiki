@@ -53,6 +53,23 @@ Extra components with properties unavailable in Lazarus/FPC native components
 
   **Alignment** : Title position on the box : Left, right or center<br>
   **BorderColor** (Tcolor) : Color of the box border
+  
+### TbbTrackBar properties
+
+  **SliderColor** Slider default color <br>
+  **SliderColorDown** Slider color on mouse button down<br>
+  **SliderColorHover** Slider color on mouse cursor over<br>
+  **SliderBorderColor** Slider border color<br>
+  **SliderStyle** Slider style : ssClassic: same as TTrackBar; ssButton: button like slider<br>
+  **Slidersize** Slider's thickness. Slider width/height is always 21 pixels<br>
+  **RulerColor** Ruler color<br>
+  **RulerBorderColor** Ruler border color<br>
+  **RulerSize** Ruler thickness<br>
+  **ScaleMarks** Same as TTrackbar TickMark<br>
+  **ScaleSize** Min, max and zero scale ticks size. Other ticks are half size<br>
+  **ScaleColor** Scale iicks Color<br>
+  **Frequency** Divider for the scale ticks, also used as position step move when pgUp nd PgDn keys pressed<br>
+  **KeyIncrement** Position step move when arrow key pressed. Home key pressed set position to Min, End key pressed set position to Max
 
 Free use.
 
