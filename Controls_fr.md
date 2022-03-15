@@ -11,7 +11,7 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 **TSignalMeter** : Une barre de progression plus rapide, permet la visualisation en temps réel du niveau d'un signal audio<br>
 **TLFPTimer** : Composant FPTimer<br>
 **TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br>
-**TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables (expérimental)
+**TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables
 
 ### Propriétés de TCheckBoxX
 
@@ -53,6 +53,23 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 
   **Alignment** : Position du titre sur la boîte : gauche, droite ou centre<br>
   **BorderColor** (Tcolor) : Couleur de la bordure
+  
+### Propriétés de TbbTrackBar
+
+  **SliderColor** Couleur par défaut du Slider<br>
+  **SliderColorDown** Couleur du Slider quand le bouton de la souris est appuyé<br>
+  **SliderColorHover** Couleur du Slider quand le curseur de la souris le survole<br>
+  **SliderBorderColor** Couleur de la bordure du Slider<br>
+  **SliderStyle** Style du Slider : ssClassic: Identique à celui de TTrackBar; ssButton: slider de type "bouton"<br>
+  **Slidersize** Epaisseur du Slider. la largeur/hauteur du Slider est toujours de 21 pixels<br>
+  **RulerColor** Couleur du Ruler<br>
+  **RulerBorderColor** Couleur de la bordure du Ruler<br>
+  **RulerSize** Epaisseur du Ruler<br>
+  **ScaleMarks** Identique au TickMark du TTrackbar<br>
+  **ScaleSize** Taille des divisions Min, Max et 0 de l'échelle. Les autres divisions font la moitié de cette taille<br>
+  **ScaleColor** Couleur des divisions de l'échelle<br>
+  **Frequency** Diviseur de l'échelle, également utilisé pour l'action des touches PgUp et PgDn<br>
+  **KeyIncrement** Incrément de la position lors de l'action des touches "flèches". La touche Home potionne à Min, la touche End à Max 
   
 Utilisation libre
 
