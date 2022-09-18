@@ -76,7 +76,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 
   **Enabled** Determines whether the componet is active or not<br>
   **Identifier** A unique string defining the application. Use a GUID to be sure no other application can have the same identifier. If no identifier is provided, the executable name is used.<br>
-  **Useparameter** Allow simultaneous execution of the same application wwhith differeent command line parameters.<br>
+  **Useparameter** Allow simultaneous execution of the same application whith differeent command line parameters.<br>
   **UpdateInterval** With non-windows OS, polling interval to retreive message from second instance.<br>
   **OnOtherInstance** Event fired by the component when a second instance is launched.<br>
   _TbbOneInst use part of code from **UniqueInstance** component developed by [Luiz Américo Pereira Câmara](https://wiki.freepascal.org/User:Luizmed)_
