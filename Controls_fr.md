@@ -11,7 +11,8 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 **TSignalMeter** : Une barre de progression plus rapide, permet la visualisation en temps réel du niveau d'un signal audio<br>
 **TLFPTimer** : Composant FPTimer<br>
 **TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br>
-**TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables
+**TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables.<br>
+**TbbOneInst** : Empêche l'exécution d'une seconde instance de l'application (peut utiliser un paramètre de ligne de commande pour permettre l'exécution de plusieurs instances différentes. 
 
 ### Propriétés de TCheckBoxX
 
@@ -70,6 +71,15 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   **ScaleColor** Couleur des divisions de l'échelle<br>
   **Frequency** Diviseur de l'échelle, également utilisé pour l'action des touches PgUp et PgDn<br>
   **KeyIncrement** Incrément de la position lors de l'action des touches "flèches". La touche Home potionne à Min, la touche End à Max 
+
+### Propriétés de TbbOneInst
+
+  **Enabled** Détermine si le composant est actif ou non<br>
+  **Identifier** Une chaîne unique string définissant l'application. Utiliser un GUID pour garantir qu'aucune autre application n'a le même identifiant. Si aucun identifiant n'est utilisé, le nom de l'exécutable est utilisé.<br>
+  **Useparameter** Permet l'exécution simultanée de la même application avec de paramètres de ligne de commande diférents.<br>
+  **UpdateInterval** sur les systèmes non Windows, intervalle de polling pour récupérer les messages de la seconde instance.<br>
+  **OnOtherInstance** Evènement déclenché par le composant quand une seconde instance est lancée.<br>
+  _TbbOneInst utilise des parties du code du composant **UniqueInstance** développé par [Luiz Américo Pereira Câmara](https://wiki.freepascal.org/User:Luizmed)_
   
 Utilisation libre
 
