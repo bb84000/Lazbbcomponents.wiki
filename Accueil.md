@@ -15,6 +15,7 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 **TLFPTimer** : Composant FPTimer<br> 
 **TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br> 
 **TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables
+**TbbOneInst** : Empêche l'exécution d'une seconde instance de l'application (Peut utiliser un paramètre de ligne de commande pour permettre à des différentes instances de s'exécuter). 
 
 ## [Paquet LazbbAstroComponents](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_fr) <br>
 
