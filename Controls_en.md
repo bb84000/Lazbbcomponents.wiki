@@ -11,7 +11,8 @@ Extra components with properties unavailable in Lazarus/FPC native components
 **TSignalMeter** : A more responsive progress bar, allow real time audio signal strength<br>
 **TLFPTimer** : FPTimer component<br> 
 **TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment<br>
-**TbbTrackBar** : A customizable trackbar. Slider, ruler and scale colors can be changed 
+**TbbTrackBar** : A customizable trackbar. Slider, ruler and scale colors can be changed
+**TbbOneInst** : Prevents execution of a second instance of the application (can use a command line parameter to allow different instances to run).  
 
 ### TCheckBoxX properties
 
@@ -70,6 +71,11 @@ Extra components with properties unavailable in Lazarus/FPC native components
   **ScaleColor** Scale iicks Color<br>
   **Frequency** Divider for the scale ticks, also used as position step move when pgUp nd PgDn keys pressed<br>
   **KeyIncrement** Position step move when arrow key pressed. Home key pressed set position to Min, End key pressed set position to Max
+
+### TbbOneInst properties
+
+  **Enabled** Determines whether the componet is active or not<br>
+  **Identifier** A unique string defining the application. Use a GUID to be sure no other application can have the same identifier. If no identifier is provided, the executable name is used.<br>
 
 Free use.
 
