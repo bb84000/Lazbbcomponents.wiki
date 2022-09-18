@@ -14,6 +14,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
 **TLFPTimer** : FPTimer component<br> 
 **TitlePanel** : Panel with a title like a GroupBox. Can change border color and title alignment<br>
 **TbbTrackBar** : A customizable trackbar. Slider, ruler and scale colors can be changed
+**TbbOneInst** : Prevents execution of a second instance of the application (can use a command line parameter to allow different instances to run). 
 
 ## [LazbbAstroComponents packet](https://github.com/bb84000/Lazbbcomponents/wiki/Astro_en)<br>
 
