@@ -12,7 +12,8 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 **TLFPTimer** : Composant FPTimer<br>
 **TitlePanel** : Panel avec un titre comme une GroupBox. Couleur de bordure et alignement du titre modifiables<br>
 **TbbTrackBar** : Un trackbar personnalisable. Couleurs de bouton, règle, échelle modifiables.<br>
-**TbbOneInst** : Empêche l'exécution d'une seconde instance de l'application (peut utiliser un paramètre de ligne de commande pour permettre l'exécution de plusieurs instances différentes. 
+**TbbOneInst** : Empêche l'exécution d'une seconde instance de l'application (peut utiliser un paramètre de ligne de commande pour permettre l'exécution de plusieurs instances différentes.<br>
+**TbbOsVersion** : Récupère la version et les informations de l'OS. Remplace l'unité lazbbosver. 
 
 ### Propriétés de TCheckBoxX
 
@@ -57,30 +58,61 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   
 ### Propriétés de TbbTrackBar
 
-  **SliderColor** Couleur par défaut du Slider<br>
-  **SliderColorDown** Couleur du Slider quand le bouton de la souris est appuyé<br>
-  **SliderColorHover** Couleur du Slider quand le curseur de la souris le survole<br>
-  **SliderBorderColor** Couleur de la bordure du Slider<br>
-  **SliderStyle** Style du Slider : ssClassic: Identique à celui de TTrackBar; ssButton: slider de type "bouton"<br>
-  **Slidersize** Epaisseur du Slider. la largeur/hauteur du Slider est toujours de 21 pixels<br>
-  **RulerColor** Couleur du Ruler<br>
-  **RulerBorderColor** Couleur de la bordure du Ruler<br>
-  **RulerSize** Epaisseur du Ruler<br>
-  **ScaleMarks** Identique au TickMark du TTrackbar<br>
-  **ScaleSize** Taille des divisions Min, Max et 0 de l'échelle. Les autres divisions font la moitié de cette taille<br>
-  **ScaleColor** Couleur des divisions de l'échelle<br>
-  **Frequency** Diviseur de l'échelle, également utilisé pour l'action des touches PgUp et PgDn<br>
-  **KeyIncrement** Incrément de la position lors de l'action des touches "flèches". La touche Home potionne à Min, la touche End à Max 
+  **SliderColor** : Couleur par défaut du Slider<br>
+  **SliderColorDown** : Couleur du Slider quand le bouton de la souris est appuyé<br>
+  **SliderColorHover** : Couleur du Slider quand le curseur de la souris le survole<br>
+  **SliderBorderColor** : Couleur de la bordure du Slider<br>
+  **SliderStyle** : Style du Slider : ssClassic: Identique à celui de TTrackBar; ssButton: slider de type "bouton"<br>
+  **Slidersize** : Epaisseur du Slider. la largeur/hauteur du Slider est toujours de 21 pixels<br>
+  **RulerColor** : Couleur du Ruler<br>
+  **RulerBorderColor** : Couleur de la bordure du Ruler<br>
+  **RulerSize** : Epaisseur du Ruler<br>
+  **ScaleMarks** : Identique au TickMark du TTrackbar<br>
+  **ScaleSize** : Taille des divisions Min, Max et 0 de l'échelle. Les autres divisions font la moitié de cette taille<br>
+  **ScaleColor** : Couleur des divisions de l'échelle<br>
+  **Frequency** : Diviseur de l'échelle, également utilisé pour l'action des touches PgUp et PgDn<br>
+  **KeyIncrement** : Incrément de la position lors de l'action des touches "flèches". La touche Home potionne à Min, la touche End à Max 
 
 ### Propriétés de TbbOneInst
 
-  **Enabled** Détermine si le composant est actif ou non<br>
-  **Identifier** Une chaîne unique string définissant l'application. Utiliser un GUID pour garantir qu'aucune autre application n'a le même identifiant. Si aucun identifiant n'est utilisé, le nom de l'exécutable est utilisé.<br>
-  **Useparameter** Permet l'exécution simultanée de la même application avec de paramètres de ligne de commande diférents.<br>
-  **UpdateInterval** sur les systèmes non Windows, intervalle de polling pour récupérer les messages de la seconde instance.<br>
-  **OnOtherInstance** Evènement déclenché par le composant quand une seconde instance est lancée.<br>
+  **Enabled** : Détermine si le composant est actif ou non<br>
+  **Identifier** : Une chaîne unique string définissant l'application. Utiliser un GUID pour garantir qu'aucune autre application n'a le même identifiant. Si aucun identifiant n'est utilisé, le nom de l'exécutable est utilisé.<br>
+  **Useparameter** : Permet l'exécution simultanée de la même application avec de paramètres de ligne de commande diférents.<br>
+  **UpdateInterval** : Sur les systèmes non Windows, intervalle de polling pour récupérer les messages de la seconde instance.<br>
+  **OnOtherInstance** : Evènement déclenché par le composant quand une seconde instance est lancée.<br>
   _TbbOneInst utilise des parties du code du composant **UniqueInstance** développé par [Luiz Américo Pereira Câmara](https://wiki.freepascal.org/User:Luizmed)_
   
+### Propriétés, variables et procédure de TbbOsVersion 
+  
+  ### _Propriétés (lecture seule)_
+
+  **OSName** : Nom du système d'exploitation.<br>
+  **Architecture** : Architecture du processeur.<br>
+  **VerDetail** : Description de l'OS, avec version, build etc.<br>
+  _Propriétés Windows_<br>
+  **VerMaj** :  Numéro de version majeur<br>
+  **VerMin** : Numéro de version mineur<br>
+  **VerBuild** : Numéro de build<br>
+  **VerSup** : Informations de version supplémentaires<br>
+  **VerMask** : Masque suite de produit<br>
+  **VerTyp** : Type Windows<br>
+  **VerProd** : Type de version<br>
+  _Propriétés Linux, Unix ou MacOs_<br>
+  **KernelName** : Nom du noyau de l'OS<br>;
+  **KernelRelease** : Version du noyau de l'OS<br>
+  **KernelVersion** : Sous-version du noyau de l'OS<br>
+  **NetworkNode** : Nom du noeud de réseau<br>
+   
+  ### _Variables_
+  
+  **ProdStr** : array of String: Tableau contenant les définitions de l'OS (Windows)<br>
+  **Win10Build** : array of array of String: Numéros de build et description des versions de Windows 10<br>
+  **Win11Build** : array of array of String: Numéros de build et description des versions de Windows 11<br>
+ 
+  ### _Procedure_
+  
+  **GetSysInfo** : Relance la détection des infos de l'OS
+
 Utilisation libre
 
-bb- sdtp - Mars 2022
+bb- sdtp - Septembre 2022
