@@ -102,7 +102,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
   **Win10Build** : array of array of String: Windows 10 build numbers and versions descriptions<br>
   **Win11Build** : array of array of String: Windows 11 build numbers and versions descriptions<br>
  
-  ## Procedure
+  #### Procedure
   
   **GetSysInfo** : Reset OS info detection
 
