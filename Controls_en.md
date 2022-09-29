@@ -77,7 +77,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
   
 ### TbbOsVersion properties, variables and procedure 
   
-  ## Properties (read-only)
+  ### _Properties (read-only)_
 
   **OSName** : Operating system name.<br>
   **Architecture** : Processor architecture.<br>
@@ -96,13 +96,13 @@ Extra components with properties unavailable in Lazarus/FPC native components
   **KernelVersion** : OS kernel version<br>
   **NetworkNode** : Network node name<br>
    
-  ## Variables
+  ### _Variables_
   
   **ProdStr** : array of String: array containing definition of OS (Windows only)<br>
   **Win10Build** : array of array of String: Windows 10 build numbers and versions descriptions<br>
   **Win11Build** : array of array of String: Windows 11 build numbers and versions descriptions<br>
  
-  **_Procedure_**
+  ### _Procedure_
   
   **GetSysInfo** : Reset OS info detection
 
