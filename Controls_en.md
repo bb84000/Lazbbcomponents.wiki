@@ -1,4 +1,4 @@
-# Paquet LazbbComponents<br>
+# LazbbComponents package<br>
 
 [Vers page du paquet en Français](https://github.com/bb84000/Lazbbcomponents/wiki/Controls_fr)<br>
 
