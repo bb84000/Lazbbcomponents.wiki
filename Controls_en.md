@@ -94,7 +94,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
   **VerTyp** : Windows type (read-only)<br>
   **VerProd** : Version type (read-only)<br>
   _Linux, Unix or MacOs only properties_<br>
-  **KernelName** : OS kernel name (read-only)<br>;
+  **KernelName** : OS kernel name (read-only)<br>
   **KernelRelease** : OS kernel release (read-only)<br>
   **KernelVersion** : OS kernel version (read-only)<br>
   **NetworkNode** : Network node name (read-only)<br>
