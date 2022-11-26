@@ -65,6 +65,7 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
   **SliderStyle** : Style du Slider : ssClassic: Identique à celui de TTrackBar; ssButton: slider de type "bouton"<br>
   **Slidersize** : Epaisseur du Slider. la largeur/hauteur du Slider est toujours de 21 pixels<br>
   **RulerColor** : Couleur du Ruler<br>
+  **RulerActiveColor** : Couleur du Ruler entre 0 et la position courante>br>
   **RulerBorderColor** : Couleur de la bordure du Ruler<br>
   **RulerSize** : Epaisseur du Ruler<br>
   **ScaleMarks** : Identique au TickMark du TTrackbar<br>
@@ -112,4 +113,4 @@ Composants supplémentaires ayant des propriétés non disponibles dsans ceux de
 
 Utilisation libre
 
-bb- sdtp - Octobre 2022
+bb- sdtp - Novembre 2022
