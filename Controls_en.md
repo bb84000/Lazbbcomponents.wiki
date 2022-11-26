@@ -57,6 +57,7 @@ Extra components with properties unavailable in Lazarus/FPC native components
   **SliderStyle** : ssClassic: same as TTrackBar; ssButton: button like slider<br>
   **Slidersize** : Slider's thickness. Slider width/height is always 21 pixels<br>
   **RulerColor** : Ruler color<br>
+  **RulerActiveColor** Ruler background color between 0 and the current position<br>
   **RulerBorderColor** : Ruler border color<br>
   **RulerSize** : Ruler thickness<br>
   **ScaleMarks** : Same as TTrackbar TickMark<br>
