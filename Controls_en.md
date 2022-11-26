@@ -106,4 +106,4 @@ Extra components with properties unavailable in Lazarus/FPC native components
 
 Free to use
 
-bb- sdtp - October 2022 
+bb- sdtp - November 2022 
